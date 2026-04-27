@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+/*
+ID = #
+CLASS = .
+REGRA = @
+*/
+
+body {
+    color: #F2E3D5;
+    background-color: #003030;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    color: #026773(0, 49, 139);
+}
+
+h1#principal {
+    background-color: #026773;
+    color: #ebebeb;
+    text-align: center;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+.basico {
+    background-color: #048796;
+}
+
+.intermediario {
+    background-color: rgb(6, 172, 172);
+}
+
+.avancado {
+    background-color: rgb(3, 123, 160);
+}

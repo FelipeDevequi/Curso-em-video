@@ -1,0 +1,21 @@
+body{
+    background-color: black;
+}
+
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: aliceblue;
+    text-align: center;
+ }
+
+ .thumb1{
+    margin-left: 470px;
+ }
+
+ .thumb2{
+    margin-left: 470px;
+ }
+      
+.video{
+            margin-left: 500px;
+ }

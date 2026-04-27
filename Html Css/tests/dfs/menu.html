@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #menu {
+    position: relative;
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    background: gray;
+    width: 120px;
+
+    display: none;
+}
+
+#menu:hover #dropdown {
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <div id="menu">
+    <span>Menu</span>
+
+    <div id="dropdown">
+        <p>Opção 1</p>
+        <p>Opção 2</p>
+        <p>Opção 3</p>
+    </div>
+</div>
+</body>
+</html>

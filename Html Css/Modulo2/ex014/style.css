@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /*height: 100%;*/
+}
+
+body{
+    background-image: linear-gradient(to right, #014034, #0D0D0D);
+}
+
+main{
+    background-color: aliceblue;
+    padding: 10px;
+    width: 700px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(1, 65, 73);
+}
+
+h1{
+    color: #038C73;
+    text-align: center;
+    text-shadow: 2px 3px 16px #00eeff49;
+}
+
+h2{
+    color: #005974;
+}
+p{
+    text-align: justify;
+}

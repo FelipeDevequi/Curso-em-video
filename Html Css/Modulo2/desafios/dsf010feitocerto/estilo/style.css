@@ -1,0 +1,213 @@
+@charset "UTF-8";
+
+/*---------------------------------------------------------*/
+/*-----------------------  FONTES  -----------------------*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face {
+    font-family: 'Android' ;
+    src: url(../fontes/idroid.otf) format('opentype');
+    font-weight: normal;
+}
+
+/*------------------ REGRAS GLOBAIS ------------------------*/
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/*---------------------------------------------------------*/
+/*------------------------  ROOT  -------------------------*/
+
+:root {
+    --cor0: #c5ebd6;
+    --cor1: #83e1ad;
+    --cor2: #3ddc84;
+    --cor3: #2fa866;
+    --cor4: #1a5c37;
+    --cor5: #063d1e;
+
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-destaque: 'Bebas Neue', cursive;
+    --fonte-android: 'Android', cursive;
+}
+
+/*---------------------------------------------------------*/
+/*-----------------------  BODY  --------------------------*/
+
+body {
+    background-color: var(--cor0);
+    font-family: var(--fonte-padrao);
+}
+
+/*---------------------------------------------------------*/
+/*-----------------------  HEADER  --------------------------*/
+
+header {
+    text-align: center;
+    min-height: 150px;
+    padding-top: 40px;
+    background-image: linear-gradient(to bottom, var(--cor3), var(--cor5));
+}
+
+header > h1 {
+    font-size: 3em;
+    font-family: var(--fonte-destaque);
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: var(--cor0);
+    text-shadow: -5px 2px 4px #3b3b3b;
+}
+
+header > p {
+    text-shadow: -5px 2px 4px #3b3b3b;
+    max-width: 500px;
+    margin: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: wheat;
+}
+
+/*---------------------------------------------------------*/
+/*-----------------------  NAV  --------------------------*/
+
+nav {
+    padding: 10px;
+    background-color: var(--cor5);
+    box-shadow: 1px 20px 20px 0px #00000017;
+}
+
+nav a {
+    text-decoration: none;
+    color: antiquewhite;
+    padding: 10px;
+    font-weight: bolder;
+    transition-duration: 1s;
+}
+
+nav a:hover {
+    background-color: var(--cor0);
+    color: #063d1e;
+
+}
+
+/*---------------------------------------------------------*/
+/*-----------------------  MAIN  --------------------------*/
+
+main {
+    background-color: antiquewhite;
+    max-width: 1000px;
+    min-width: 300px;
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.452);
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+main img {
+    width: 100%;
+}
+
+div.video {
+    background-color: #063d1e;
+    margin: 10px -20px 10px -20px;
+    padding: 20px;
+    padding-bottom: 55%;
+    position: relative;
+}
+
+div.video > iframe {
+    position: absolute;
+    left: 5%;
+    top: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+main h1 {
+    color: var(--cor5);
+    font-family: var(--fonte-android);
+}
+
+main h2 {
+    font-family: var(--fonte-android);
+    font-size: 1.4em;
+    background-image: linear-gradient(to right, var(--cor1), transparent);
+}
+
+main p {
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1em;
+}
+
+main strong {
+    color: var(--cor5);
+    font-weight: bold;
+}
+
+main a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #063d1e;
+    background-color: #3ddc84;
+}
+
+main a:hover {
+    text-decoration: underline;
+    color: #1a5c37;
+}
+
+main a.externa::after {
+    content: "🍀";
+}
+main img#pequeno {
+    max-width: 350px;
+    display: block;
+    margin: auto;
+}
+
+/*---------------------------------------------------------*/
+/*-----------------------  ASIDE  --------------------------*/
+
+aside {
+    background-color: var(--cor2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px black;
+}
+
+aside > ul {
+    list-style-position: inside;
+    list-style-type: '✔️ ';
+    columns: 2;
+}
+aside > h3{
+    background-color: #063d1e;
+    color: wheat;
+    padding: 10px;
+    margin: -10px -10px 0 -10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;    
+} 
+
+/*---------------------------------------------------------*/
+/*-----------------------  FOOTER  --------------------------*/
+
+footer {
+    background-color: var(--cor5);
+    color: antiquewhite;
+    text-align: center;
+    font-size: 0.8em;
+    padding: 3px;
+}
+
+footer > a {
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}

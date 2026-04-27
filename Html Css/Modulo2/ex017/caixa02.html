@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt=br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping tags</title>
+    <style>
+        @font-face {
+            font-family: "sla";
+            src: url(fonts/monograph-Regular.ttf) format(truetype);
+            font-weight: 100;
+            font-style: normal;
+        }
+        body {
+            margin: 0;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        
+        header {
+            background-color: black;
+            color: aliceblue;
+            font-family: 'sla','Times New Roman', Times, serif;
+            text-align: center;
+            padding: 2px;
+        }
+
+        main {
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            margin: 10px;
+        }
+
+        article {
+            padding: 10px;
+            background-color: rgb(194, 194, 194);
+        }
+
+        footer {
+            background-color: black;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 10px;
+        }
+        #nome {
+            color: rgb(0, 0, 0);
+            width: 130px;
+        }
+
+        #nome > aside {
+            display: none;
+        }
+
+        #nome:hover > aside{
+            display: block;
+            background-color: rgb(49, 49, 49);
+            color: aliceblue;
+        }
+        
+        nav > a {
+            font-family: 'Times New Roman', Times, serif;
+            text-decoration: none;
+            color: rgb(10, 10, 10);
+            margin-left: 45px;
+            margin-right: 45px;
+        }
+
+        nav > a:hover {
+            text-decoration: underline;
+        }
+        
+        nav > a:visited {
+            color: rgb(109, 109, 109);
+        }
+
+        article {
+            box-shadow: 8px 6px 0px 0px rgb(99, 99, 99);
+
+        }
+
+        article > p {
+            text-indent: 8px;
+        }
+
+        footer > p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu site</h1>
+        <nav>
+            <a href="#">Youtube</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twtter</a>
+        </nav>
+    </header>
+    <main>
+        <section id="assuntos">
+            <article>
+                <h2>Noticias do Brasil</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi cupiditate aspernatur porro perferendis iusto aperiam accusamus adipisci corrupti explicabo odio illum doloremque,<br> laudantium ea ab earum. Illo ratione explicabo hic!</p>
+                <div id="nome"> Autor
+                    <aside>Feito por Devequi versão autor</aside>
+                </div>
+            </article>
+        </section>
+
+    </main>
+    <footer>
+        <p>Feitor
+             por deveqyz
+        </p>
+    </footer>
+</body>
+</html>
